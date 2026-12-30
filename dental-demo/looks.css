@@ -1,0 +1,15 @@
+@font-face{font-family:Sign-narrow;src:url(fonts/sign-narrow-latin.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0020-007E,U+2019}
+@font-face{font-family:Sign-narrow;src:url(fonts/sign-narrow-deva.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0900-097F}
+@font-face{font-family:Sign-plain;src:url(fonts/sign-plain-latin.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0020-007E,U+2019}
+@font-face{font-family:Sign-plain;src:url(fonts/sign-plain-deva.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0900-097F}
+@font-face{font-family:Sign-wide;src:url(fonts/sign-wide-latin.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0020-007E,U+2019}
+@font-face{font-family:Sign-wide;src:url(fonts/sign-wide-deva.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0900-097F}
+[data-l=orthopaedic]{--primary:#1F4E8C;--tint:#E9EFF7;--sign:Sign-wide,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=dental]{--primary:#0B6472;--tint:#E4F1F2;--sign:Sign-plain,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=eye]{--primary:#5A3A8E;--tint:#F0EBF7;--sign:Sign-wide,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=child]{--primary:#A3362B;--tint:#FBEBE8;--sign:Sign-plain,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=womens-health]{--primary:#8C2A5B;--tint:#F8E9F1;--sign:Sign-plain,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=skin]{--primary:#8A4A12;--tint:#F8EDE1;--sign:Sign-wide,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=general]{--primary:#1E6340;--tint:#E6F2EA;--sign:Sign-narrow,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=ayush]{--primary:#55601A;--tint:#F0F2E0;--sign:Sign-plain,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+[data-l=custom]{--primary:#2B4A54;--tint:#E8EFF1;--sign:Sign-narrow,"Noto Sans Devanagari","Nirmala UI",sans-serif}

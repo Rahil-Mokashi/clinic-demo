@@ -1,0 +1,215 @@
+{
+ "slug": "general-demo",
+ "version": 1,
+ "effectiveFrom": "2026-12-30",
+ "prices": {
+  "CON1": {
+   "paise": 20000,
+   "name": {
+    "en": "First consultation",
+    "mr": "पहिली तपासणी",
+    "hi": "पहली जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON2": {
+   "paise": 10000,
+   "name": {
+    "en": "Follow-up visit",
+    "mr": "पुनर्तपासणी",
+    "hi": "दोबारा जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON3": {
+   "paise": 50000,
+   "name": {
+    "en": "Home visit within 3 km",
+    "mr": "३ किमीच्या आत घरी भेट",
+    "hi": "3 किमी के अंदर घर पर विज़िट"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "BPCHK": {
+   "paise": 3000,
+   "name": {
+    "en": "Blood pressure check",
+    "mr": "रक्तदाब तपासणी",
+    "hi": "ब्लड प्रेशर जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "SUGAR1": {
+   "paise": 5000,
+   "name": {
+    "en": "Blood sugar, finger prick",
+    "mr": "रक्तातील साखर, बोटातून",
+    "hi": "ब्लड शुगर, उँगली से"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "FBS1": {
+   "paise": 8000,
+   "name": {
+    "en": "Fasting blood sugar",
+    "mr": "उपाशीपोटी रक्तातील साखर",
+    "hi": "खाली पेट ब्लड शुगर"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "HBA1C": {
+   "paise": 45000,
+   "name": {
+    "en": "HbA1c",
+    "mr": "एचबीए१सी",
+    "hi": "एचबीए1सी"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "CBC1": {
+   "paise": 30000,
+   "name": {
+    "en": "Complete blood count (CBC)",
+    "mr": "संपूर्ण रक्त गणना (सीबीसी)",
+    "hi": "पूर्ण रक्त गणना (सीबीसी)"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "URIN1": {
+   "paise": 15000,
+   "name": {
+    "en": "Urine routine test",
+    "mr": "लघवीची सामान्य चाचणी",
+    "hi": "पेशाब की सामान्य जाँच"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "DENG1": {
+   "paise": 60000,
+   "name": {
+    "en": "Dengue rapid test",
+    "mr": "डेंग्यू जलद चाचणी",
+    "hi": "डेंगू रैपिड टेस्ट"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "ECG1": {
+   "paise": 25000,
+   "name": {
+    "en": "ECG",
+    "mr": "ईसीजी",
+    "hi": "ईसीजी"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "DRESS1": {
+   "paise": 15000,
+   "name": {
+    "en": "Wound cleaning and dressing",
+    "mr": "जखम साफ करणे आणि ड्रेसिंग",
+    "hi": "घाव की सफ़ाई और ड्रेसिंग"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "STITCH": {
+   "paise": 60000,
+   "name": {
+    "en": "Stitches for a small cut, up to 5",
+    "mr": "लहान जखमेला टाके, ५ पर्यंत",
+    "hi": "छोटे घाव पर टाँके, 5 तक"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "INJ2": {
+   "paise": 5000,
+   "name": {
+    "en": "Injection, giving charge",
+    "mr": "इंजेक्शन देण्याचे शुल्क",
+    "hi": "इंजेक्शन लगाने का शुल्क"
+   },
+   "unit": {
+    "en": "per dose",
+    "mr": "प्रति डोस",
+    "hi": "प्रति खुराक"
+   }
+  },
+  "NEBU1": {
+   "paise": 15000,
+   "name": {
+    "en": "Nebulisation",
+    "mr": "नेब्युलायझेशन",
+    "hi": "नेबुलाइज़ेशन"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "CERT1": {
+   "paise": 20000,
+   "name": {
+    "en": "Medical fitness certificate",
+    "mr": "वैद्यकीय तंदुरुस्ती प्रमाणपत्र",
+    "hi": "मेडिकल फ़िटनेस प्रमाणपत्र"
+   },
+   "unit": {
+    "en": "per certificate",
+    "mr": "प्रति प्रमाणपत्र",
+    "hi": "प्रति प्रमाणपत्र"
+   }
+  }
+ }
+}

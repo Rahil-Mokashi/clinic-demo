@@ -1,0 +1,202 @@
+{
+ "slug": "ortho-demo",
+ "version": 1,
+ "effectiveFrom": "2026-12-30",
+ "prices": {
+  "CON1": {
+   "paise": 50000,
+   "name": {
+    "en": "First consultation",
+    "mr": "पहिली तपासणी",
+    "hi": "पहली जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON2": {
+   "paise": 30000,
+   "name": {
+    "en": "Follow-up visit",
+    "mr": "पुनर्तपासणी",
+    "hi": "दोबारा जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON3": {
+   "paise": 70000,
+   "name": {
+    "en": "Second opinion with report review",
+    "mr": "रिपोर्ट पाहून दुसरे मत",
+    "hi": "रिपोर्ट देखकर दूसरी राय"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "XRAY1": {
+   "paise": 45000,
+   "name": {
+    "en": "Digital X-ray, one view",
+    "mr": "डिजिटल एक्स-रे, एक बाजू",
+    "hi": "डिजिटल एक्स-रे, एक तरफ़ से"
+   },
+   "unit": {
+    "en": "per view",
+    "mr": "प्रति चित्र",
+    "hi": "प्रति तस्वीर"
+   }
+  },
+  "XRAY2": {
+   "paise": 75000,
+   "name": {
+    "en": "Digital X-ray, two views",
+    "mr": "डिजिटल एक्स-रे, दोन बाजू",
+    "hi": "डिजिटल एक्स-रे, दो तरफ़ से"
+   },
+   "unit": {
+    "en": "per test",
+    "mr": "प्रति चाचणी",
+    "hi": "प्रति जाँच"
+   }
+  },
+  "PLAST1": {
+   "paise": 180000,
+   "name": {
+    "en": "Plaster cast, below elbow",
+    "mr": "प्लास्टर, कोपराखाली",
+    "hi": "प्लास्टर, कोहनी के नीचे"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "PLAST2": {
+   "paise": 260000,
+   "name": {
+    "en": "Plaster cast, below knee",
+    "mr": "प्लास्टर, गुडघ्याखाली",
+    "hi": "प्लास्टर, घुटने के नीचे"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "PLREM": {
+   "paise": 30000,
+   "name": {
+    "en": "Plaster removal",
+    "mr": "प्लास्टर काढणे",
+    "hi": "प्लास्टर हटाना"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "SPLIN": {
+   "paise": 90000,
+   "name": {
+    "en": "Splint or slab",
+    "mr": "स्प्लिंट किंवा स्लॅब",
+    "hi": "स्प्लिंट या स्लैब"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "INJ1": {
+   "paise": 120000,
+   "name": {
+    "en": "Joint injection",
+    "mr": "सांध्यातील इंजेक्शन",
+    "hi": "जोड़ में इंजेक्शन"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "ASPIR": {
+   "paise": 150000,
+   "name": {
+    "en": "Removing fluid from the knee",
+    "mr": "गुडघ्यातील पाणी काढणे",
+    "hi": "घुटने से पानी निकालना"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "PHYS1": {
+   "paise": 40000,
+   "name": {
+    "en": "Physiotherapy session",
+    "mr": "फिजिओथेरपी सत्र",
+    "hi": "फिजियोथेरेपी सत्र"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "PHYS2": {
+   "paise": 50000,
+   "name": {
+    "en": "Ultrasound therapy with exercise",
+    "mr": "अल्ट्रासाऊंड थेरपी आणि व्यायाम",
+    "hi": "अल्ट्रासाउंड थेरेपी और व्यायाम"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "GAIT1": {
+   "paise": 60000,
+   "name": {
+    "en": "Walking and foot check",
+    "mr": "चालण्याची आणि पावलांची तपासणी",
+    "hi": "चाल और पैरों की जाँच"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "CERT1": {
+   "paise": 25000,
+   "name": {
+    "en": "Medical fitness certificate",
+    "mr": "वैद्यकीय तंदुरुस्ती प्रमाणपत्र",
+    "hi": "मेडिकल फ़िटनेस प्रमाणपत्र"
+   },
+   "unit": {
+    "en": "per certificate",
+    "mr": "प्रति प्रमाणपत्र",
+    "hi": "प्रति प्रमाणपत्र"
+   }
+  }
+ }
+}

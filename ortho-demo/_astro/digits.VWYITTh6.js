@@ -1,0 +1,1 @@
+var e=e=>e.replace(/[०-९]/g,e=>String(e.charCodeAt(0)-2406));function t(t){let n=e(t).replace(/[\s().-]/g,``).replace(/^(?:\+91|0091|91(?=\d{10}$)|0(?=\d{10}$))/,``);return/^[6-9]\d{9}$/.test(n)?`+91${n}`:null}export{t as n,e as t};

@@ -1,0 +1,7 @@
+Copyright (c) 2026 Rahil Mokashi. All rights reserved.
+
+This source code and everything generated from it are the property of
+Rahil Mokashi. No permission is given to use, copy, change, publish,
+distribute, sublicense or sell any part of it without his written consent.
+
+Third-party packages keep their own licences.

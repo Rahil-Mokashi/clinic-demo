@@ -1,0 +1,215 @@
+{
+ "slug": "dental-demo",
+ "version": 1,
+ "effectiveFrom": "2026-12-30",
+ "prices": {
+  "CON1": {
+   "paise": 30000,
+   "name": {
+    "en": "First consultation",
+    "mr": "पहिली तपासणी",
+    "hi": "पहली जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON2": {
+   "paise": 15000,
+   "name": {
+    "en": "Follow-up visit",
+    "mr": "पुनर्तपासणी",
+    "hi": "दोबारा जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "CON3": {
+   "paise": 35000,
+   "name": {
+    "en": "Children's dental check",
+    "mr": "मुलांची दंत तपासणी",
+    "hi": "बच्चों के दाँतों की जाँच"
+   },
+   "unit": {
+    "en": "per visit",
+    "mr": "प्रति भेट",
+    "hi": "प्रति विज़िट"
+   }
+  },
+  "DXRAY": {
+   "paise": 20000,
+   "name": {
+    "en": "Tooth X-ray",
+    "mr": "दाताचा एक्स-रे",
+    "hi": "दाँत का एक्स-रे"
+   },
+   "unit": {
+    "en": "per view",
+    "mr": "प्रति चित्र",
+    "hi": "प्रति तस्वीर"
+   }
+  },
+  "OPG1": {
+   "paise": 60000,
+   "name": {
+    "en": "Full-mouth X-ray (OPG)",
+    "mr": "संपूर्ण तोंडाचा एक्स-रे (ओपीजी)",
+    "hi": "पूरे मुँह का एक्स-रे (ओपीजी)"
+   },
+   "unit": {
+    "en": "per view",
+    "mr": "प्रति चित्र",
+    "hi": "प्रति तस्वीर"
+   }
+  },
+  "SCALE": {
+   "paise": 100000,
+   "name": {
+    "en": "Teeth cleaning (scaling)",
+    "mr": "दात साफ करणे (स्केलिंग)",
+    "hi": "दाँतों की सफ़ाई (स्केलिंग)"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "GUM1": {
+   "paise": 250000,
+   "name": {
+    "en": "Deep cleaning below the gums",
+    "mr": "हिरड्यांखालील खोल सफाई",
+    "hi": "मसूड़ों के नीचे गहरी सफ़ाई"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  },
+  "FILL1": {
+   "paise": 120000,
+   "name": {
+    "en": "Tooth-coloured filling",
+    "mr": "दाताच्या रंगाचे फिलिंग",
+    "hi": "दाँत के रंग की फ़िलिंग"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "RCT1": {
+   "paise": 450000,
+   "name": {
+    "en": "Root canal treatment",
+    "mr": "रूट कॅनल उपचार",
+    "hi": "रूट कैनाल इलाज"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "RCT2": {
+   "paise": 550000,
+   "name": {
+    "en": "Repeat root canal treatment",
+    "mr": "पुन्हा रूट कॅनल उपचार",
+    "hi": "दोबारा रूट कैनाल इलाज"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "CROWN": {
+   "paise": 500000,
+   "name": {
+    "en": "Crown (cap), metal-ceramic",
+    "mr": "क्राउन (कॅप), मेटल-सिरॅमिक",
+    "hi": "क्राउन (कैप), मेटल-सिरेमिक"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "CROWZ": {
+   "paise": 1000000,
+   "name": {
+    "en": "Crown (cap), zirconia",
+    "mr": "क्राउन (कॅप), झिरकोनिया",
+    "hi": "क्राउन (कैप), ज़िरकोनिया"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "EXTR1": {
+   "paise": 80000,
+   "name": {
+    "en": "Tooth removal",
+    "mr": "दात काढणे",
+    "hi": "दाँत निकालना"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "EXTR2": {
+   "paise": 500000,
+   "name": {
+    "en": "Surgical wisdom tooth removal",
+    "mr": "शस्त्रक्रियेने अक्कलदाढ काढणे",
+    "hi": "ऑपरेशन से अक्ल दाढ़ निकालना"
+   },
+   "unit": {
+    "en": "per tooth",
+    "mr": "प्रति दात",
+    "hi": "प्रति दाँत"
+   }
+  },
+  "DENT1": {
+   "paise": 1500000,
+   "name": {
+    "en": "Full denture, one jaw",
+    "mr": "पूर्ण कवळी, एक जबडा",
+    "hi": "पूरा डेन्चर, एक जबड़ा"
+   },
+   "unit": {
+    "en": "per procedure",
+    "mr": "प्रति प्रक्रिया",
+    "hi": "प्रति प्रक्रिया"
+   }
+  },
+  "FLUOR": {
+   "paise": 60000,
+   "name": {
+    "en": "Fluoride application for children",
+    "mr": "मुलांसाठी फ्लोराइड लेप",
+    "hi": "बच्चों के लिए फ़्लोराइड लेप"
+   },
+   "unit": {
+    "en": "per session",
+    "mr": "प्रति सत्र",
+    "hi": "प्रति सत्र"
+   }
+  }
+ }
+}

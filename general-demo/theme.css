@@ -1,0 +1,12 @@
+@font-face{font-family:Sign;src:url(fonts/sign-narrow-latin.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0020-007E,U+00A0,U+00A9,U+00B0,U+00B7,U+00D7,U+00E9,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20B9,U+2212}
+@font-face{font-family:Sign;src:url(fonts/sign-narrow-deva.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+@font-face{font-family:Text;src:url(fonts/text-latin.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0020-007E,U+00A0,U+00A9,U+00B0,U+00B7,U+00D7,U+00E9,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20B9,U+2212}
+@font-face{font-family:Text;src:url(fonts/text-deva.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+:root{--primary:#1E6340;--deep:#16472e;--tint:#E6F2EA}
+:root{--ratio:1.534;--left:19.67%;--width:60.67%}
+.at-fever{--x:18.91%;--y:8.52%}
+.at-sugar-bp{--x:18.91%;--y:48.32%}
+.at-stomach{--x:18.91%;--y:68.29%}
+.at-certificate{--x:81.09%;--y:20.42%}
+.at-checkup{--x:81.09%;--y:46.15%}
+.at-injury{--x:81.09%;--y:63.2%}

@@ -1,0 +1,12 @@
+@font-face{font-family:Sign;src:url(fonts/sign-plain-latin.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0020-007E,U+00A0,U+00A9,U+00B0,U+00B7,U+00D7,U+00E9,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20B9,U+2212}
+@font-face{font-family:Sign;src:url(fonts/sign-plain-deva.woff2) format("woff2");font-weight:600 800;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+@font-face{font-family:Text;src:url(fonts/text-latin.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0020-007E,U+00A0,U+00A9,U+00B0,U+00B7,U+00D7,U+00E9,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20B9,U+2212}
+@font-face{font-family:Text;src:url(fonts/text-deva.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+:root{--primary:#0B6472;--deep:#084852;--tint:#E4F1F2}
+:root{--ratio:1.146;--left:19.68%;--width:60.65%}
+.at-gums{--x:18.98%;--y:11.05%}
+.at-missing-teeth{--x:18.98%;--y:79.84%}
+.at-child-teeth{--x:18.98%;--y:92.57%}
+.at-front-teeth{--x:81.02%;--y:6.04%}
+.at-back-teeth{--x:81.02%;--y:25.11%}
+.at-wisdom-teeth{--x:81.02%;--y:55.96%}

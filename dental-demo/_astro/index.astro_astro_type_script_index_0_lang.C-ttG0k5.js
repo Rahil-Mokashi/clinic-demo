@@ -1,0 +1,1 @@
+var e=null;try{e=localStorage.getItem(`clinic:lang`)}catch{}var t=document.querySelector(`[data-door="${e===`mr`||e===`hi`||e===`en`?e:``}"]`);t&&location.replace(t.href);

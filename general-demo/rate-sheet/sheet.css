@@ -1,0 +1,57 @@
+@font-face { font-family: Sheet; src: url(../fonts/text-latin.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0-8FF, U+2000-200B, U+200E-2BFF; }
+@font-face { font-family: Sheet; src: url(../fonts/text-deva.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+900-97F, U+1CD0-1CFF, U+200C-200D, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: Sheet; src: url(../fonts/sign-plain-latin.woff2) format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0-8FF, U+2000-200B, U+200E-2BFF; }
+@font-face { font-family: Sheet; src: url(../fonts/sign-plain-deva.woff2) format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+900-97F, U+1CD0-1CFF, U+200C-200D, U+25CC, U+A8E0-A8FF; }
+@page { size: A4; margin: 12mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #1b2430; background: #fff; font: 16px/1.5 Sheet, Mukta, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif; }
+nav { display: flex; gap: 16px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #7a8594; }
+nav a { color: inherit; padding: 12px 0; }
+nav button { font: inherit; min-height: 48px; padding: 0 20px; border: 1px solid #1b2430; border-radius: 4px; background: #1b2430; color: #fff; }
+main { max-width: 1040px; margin: 0 auto; padding: 16px; }
+.demo { border: 2px solid #1b2430; background: #f6c945; padding: 6px 10px; margin: 0 0 16px; font-weight: 600; }
+.demo span, .title span, footer p span, address span, footer h2 span, .note span { margin-right: 18px; }
+h1 { font-size: 26px; line-height: 1.35; margin: 0; }
+h1 span { display: block; }
+h1 span + span { font-size: 21px; }
+.title { font-size: 21px; font-weight: 600; margin: 8px 0 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 8px; overflow-wrap: anywhere; }
+thead th { border-top: 3px solid #1b2430; border-bottom: 2px solid #1b2430; }
+.group th { padding-top: 16px; font-size: 18px; border-bottom: 1px solid #1b2430; }
+.group span { margin-right: 14px; }
+tbody tr:not(.group) td { border-top: 1px solid #7a8594; }
+tbody tr.more:not(.group) td { border-top: 0; padding-top: 0; }
+tbody .group + tr:not(.group) td { border-top: 0; }
+.code { white-space: nowrap; font-size: 13px; color: #4a5563; }
+.rate { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rate strong { font-size: 19px; }
+.rate small, .rate span { display: block; }
+small, .note { font-size: 13px; color: #4a5563; }
+.note { margin: 0; }
+footer { border-top: 3px solid #1b2430; margin-top: 16px; padding-top: 8px; }
+footer h2 { font-size: 16px; margin: 12px 0 4px; }
+footer p, address { margin: 4px 0; font-style: normal; }
+footer ul { margin: 0; padding: 0; list-style: none; }
+footer li span { margin-right: 14px; }
+@media screen and (max-width: 640px) {
+  thead { display: none; }
+  table, tbody, tr, td, .group th { display: block; }
+  tbody tr:not(.group) { border-top: 1px solid #7a8594; padding: 8px 0; }
+  tbody tr:not(.group) td { border: 0; padding: 1px 0; }
+  tbody tr.more { border: 0; padding-top: 0; }
+  .rate { text-align: left; }
+  .rate small, .rate span { display: inline; margin-left: 8px; }
+}
+@media print {
+  nav { display: none; }
+  main { max-width: none; padding: 0; }
+  body { font-size: 11pt; }
+  .rate strong { font-size: 13pt; }
+  thead { display: table-header-group; }
+  tr, li { break-inside: avoid; }
+  th, td { padding: 4px 6px; }
+  .group { break-after: avoid; }
+  .more { break-before: avoid; }
+  .demo { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

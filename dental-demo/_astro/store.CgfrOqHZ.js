@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/store.DzjhTSK6.js","_astro/contracts.D31JkoZP.js","_astro/money.epqVRiSx.js"])))=>i.map(i=>d[i]);
+import{t}from"./preload-helper.LLpHF7Bf.js";async function e(e){if(e.mode!==`demo`)throw Error(`No live store is connected`);let{demoStore:n}=await t(async()=>{let{demoStore:t}=await import(`./store.DzjhTSK6.js`);return{demoStore:t}},__vite__mapDeps([0,1,2]));return n(e)}export{e as t};
